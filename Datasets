@@ -1,0 +1,16 @@
+We have generated Dataset and stored in Google Drive for quick access.
+Our main goal was to capture traces of directory/file inclusion and traversal, 
+command injection, and SQL injection, and to enable reliable correlation between web access events and system-level events.
+We used combination of automated scanners and a small custom logger to produce both access logs and system logs
+on the Damn Vulnerable Web Application (DVWA).
+
+Link of the logs are given below:
+Access logs : https://drive.google.com/file/d/1w0WJftgbkNL2XuZG6SrSeFTF5MDk6pWo/view
+System logs : https://drive.google.com/file/d/126dXfJUWNlbXGNyXkEXSgscVgl_YRJ3L/view
+
+
+During dataset generation we varied payloads, request timing, and scanner options to increase the diversity of logged events
+and to avoid deterministic patterns that could bias downstream analytics. All experiments were performed in an isolated lab environment
+using DVWA instances under our control; no production systems or third-party networks were targeted. Logs distributed with the dataset 
+were inspected to remove any hard-coded secrets or private information and, where appropriate, sanitized while preserving the structural
+and behavioral features necessary for research. 
